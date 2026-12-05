@@ -92,6 +92,8 @@
   </tr>
 </table>
 
+<p align="center"><b>New:</b> <a href="https://github.com/xi-kki/tailor-invoice">Tailor Invoice</a>: USDC invoices for a tailor, built on Arc (testnet prototype) · <a href="https://tailor-invoice.vercel.app">Live</a></p>
+
 ---
 
 ## <img src="https://unpkg.com/lucide-static@latest/icons/wrench.svg" width="28" height="28" align="bottom" /> Tech Stack
